@@ -2,3 +2,4 @@
 .github/workflows/
 .github/workflows/assign-pr.yml
 .github/workflows/ansible.yml
+.github/workflows/review-pr.yml
